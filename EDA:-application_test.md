@@ -1,3 +1,9 @@
+Q: "XNA" means missing value?  
+A: ?  
+
+
+Q: For DAYS_xxx columns, 365243 means missing value?  
+A: ?  
 
 
 Q: AMT_REQ_CREDIT_BUREAU_YEAR > AMT_REQ_CREDIT_BUREAU_QRT > AMT_REQ_CREDIT_BUREAU_MON > AMT_REQ_CREDIT_BUREAU_WEEK > AMT_REQ_CREDIT_BUREAU_DAY > AMT_REQ_CREDIT_BUREAU_HOUR?  
