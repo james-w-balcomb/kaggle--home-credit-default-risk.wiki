@@ -23,3 +23,13 @@ distribution looks BAD
 
 EXT_SOURCE_2  
 distribution looks BAD  
+
+CODE_GENDER  
+There are 4 unknowns for GENDER.  
+Otherwise, there are 202,448 Female (0.6584) and 105,059 (0.34165) Male.  
+Can we just randomly assign 3 of the unknowns to be female and 1 to be male?  
+(Is there a name for this kind of methodology?)  
+application_train.loc[application_train.SK_ID_CURR == 141289, 'CODE_GENDER'] = 'F'  
+application_train.loc[application_train.SK_ID_CURR == 319880, 'CODE_GENDER'] = 'F'  
+application_train.loc[application_train.SK_ID_CURR == 196708, 'CODE_GENDER'] = 'F'  
+application_train.loc[application_train.SK_ID_CURR == 144669, 'CODE_GENDER'] = 'M'  
