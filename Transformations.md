@@ -3,6 +3,9 @@ df['CODE_GENDER'] = df['CODE_GENDER'].replace('XNA', np.nan)
 df['ORGANIZATION_TYPE'] = df['ORGANIZATION_TYPE'].replace('XNA', np.nan)  
 
 
+df['DAYS_EMPLOYED'] = df['DAYS_EMPLOYED'].replace(365243, np.nan)
+
+
 df['EMERGENCYSTATE_MODE'].fillna('MISSING', inplace=True)  
 df['EMERGENCYSTATE_MODE__MISSING'] = pd.Series(np.where(df['EMERGENCYSTATE_MODE'].values == 'MISSING', 1, 0), df.index)  
 df['EMERGENCYSTATE_MODE__Yes'] = pd.Series(np.where(df['EMERGENCYSTATE_MODE'].values == 'Yes', 1, 0), df.index)  
