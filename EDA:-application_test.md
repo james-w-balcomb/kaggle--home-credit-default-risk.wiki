@@ -33,3 +33,18 @@ application_train.loc[application_train.SK_ID_CURR == 141289, 'CODE_GENDER'] = '
 application_train.loc[application_train.SK_ID_CURR == 319880, 'CODE_GENDER'] = 'F'  
 application_train.loc[application_train.SK_ID_CURR == 196708, 'CODE_GENDER'] = 'F'  
 application_train.loc[application_train.SK_ID_CURR == 144669, 'CODE_GENDER'] = 'M'  
+
+
+NAME_CONTRACT_TYPE  
+Cash loans      278,232 (0.9048)  
+Revolving loans  29,279 (0.0952)  
+
+
+DAYS_LAST_PHONE_CHANGE  
+0.0       37672  
+Hard to believe the highest count is people that changes their phone number the day of their application
+
+
+OWN_CAR_AGE  
+64.0    2443
+Not sure how I feel about the 18th highest value being 64 years old, considering the distribution of the other counts.  
