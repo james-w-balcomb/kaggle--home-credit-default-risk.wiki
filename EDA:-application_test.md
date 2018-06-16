@@ -48,3 +48,18 @@ Hard to believe the highest count is people that changes their phone number the 
 OWN_CAR_AGE  
 64.0    2443
 Not sure how I feel about the 18th highest value being 64 years old, considering the distribution of the other counts.  
+
+
+EMERGENCYSTATE_MODE  
+Description:  
+Normalized information about building where the client lives, What is average (_AVG suffix), modus (_MODE suffix), median (_MEDI suffix) apartment size, common area, living area, age of building, number of elevators, number of entrances, state of the building, number of floor  
+Value Counts:  
+No     159,428  
+NaN    145,755  
+Yes      2,328  
+"I don't get it."  
+"What don't you get, Josh?"  
+It's a modus of Yes, No, and NULL?  
+Q: NaN?  
+A: Unknown?  
+
