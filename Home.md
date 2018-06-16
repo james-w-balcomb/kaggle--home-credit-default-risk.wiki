@@ -8,3 +8,6 @@ Target variable (1 - client with payment difficulties: he/she had late payment m
 
 Baseline Values for Variables:  
 NAME_CONTRACT_TYPE: "Cash loans" {"Cash loans", "Revolving loans"}  
+
+
+EMERGENCYSTATE_MODE: "No" {"No", NaN, "Yes"}  
