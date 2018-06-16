@@ -36,8 +36,12 @@ application_train.loc[application_train.SK_ID_CURR == 144669, 'CODE_GENDER'] = '
 
 
 NAME_CONTRACT_TYPE  
+Description:  
+Value Counts:  
 Cash loans      278,232 (0.9048)  
 Revolving loans  29,279 (0.0952)  
+Handling:  
+Transformed to NAME_CONTRACT_TYPE__Cash_loans, where 1 is "Cash loans" and 0 is "Revolving loans"  
 
 
 DAYS_LAST_PHONE_CHANGE  
