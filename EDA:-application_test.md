@@ -63,3 +63,42 @@ It's a modus of Yes, No, and NULL?
 Q: NaN?  
 A: Unknown?  
 
+
+FLAG_CONT_MOBILE  
+Description:  
+Was mobile phone reachable (1=YES, 0=NO)  
+Value Counts:  
+
+
+FLAG_EMAIL  
+Description:  
+Did client provide email (1=YES, 0=NO)  
+Value Counts:  
+
+
+FLAG_EMP_PHONE  
+Description:  
+Did client provide work phone (1=YES, 0=NO)  
+Value Counts:  
+
+
+FLAG_WORK_PHONE  
+Description:  
+Did client provide home phone (1=YES, 0=NO)  
+Value Counts:  
+
+
+FLAG_PHONE  
+Description:  
+Did client provide home phone (1=YES, 0=NO)  
+Value Counts:  
+
+
+FLAG_MOBIL  
+Description:  
+Did client provide mobile phone (1=YES, 0=NO)  
+Value Counts:  
+1    307,510  
+0          1  
+This data point does not provide any additional information.  
+PS. (1 / 307510) = 0.000003251926766609216  
