@@ -1,9 +1,9 @@
 Q: "XNA" means missing value?  
-A: ?  
+A: Yes. CODE_GENDER, ORGANIZATION_TYPE  
 
 
-Q: For DAYS_xxx columns, 365243 means missing value?  
-A: ?  
+Q: 365243 means missing value?  
+A: Yes. DAYS_EMPLOYED  
 
 
 Q: FLAG_OWN_CAR vs. OWN_CAR_AGE?  
