@@ -17,6 +17,8 @@
 
 ## continuous_column_names:  
 
+## discrete_column_names:  
+
 ## integer_column_names:  
 
 ## decimal_column_names:  
