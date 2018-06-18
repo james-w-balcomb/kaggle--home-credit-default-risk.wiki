@@ -106,3 +106,21 @@ Value Counts:
 0          1  
 This data point does not provide any additional information.  
 PS. (1 / 307510) = 0.000003251926766609216  
+
+
+NAME_EDUCATION_TYPE  
+Description:  
+Level of highest education the client achieved  
+Value Counts:  
+Secondary / secondary special  218,391  
+Higher education                74,863  
+Incomplete higher               10,277  
+Lower secondary                  3,816  
+Academic degree                    164  
+This looks to be based on the [International Standard Classification of Education (ISCED)](http://uis.unesco.org/en/topic/international-standard-classification-education-isced).  
+Based on the descriptions and the percenatges compared to international averages, I estimate the order of the levels in this ordinal variable to be as follows:  
+Academic degree                   0.05%  
+Higher education                 24.35%  
+Incomplete higher                 3.34%  
+Secondary / secondary special    71.02%  
+Lower secondary                   1.24%  
