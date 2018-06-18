@@ -26,6 +26,7 @@
 ## decimal_column_names:  
 
 ## currency_column_names:  
+'AMT_ANNUITY', 'AMT_CREDIT', 'AMT_GOODS_PRICE', 'AMT_INCOME_TOTAL'
 
 ## timestamp_column_names:  
 
