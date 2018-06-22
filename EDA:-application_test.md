@@ -7,7 +7,12 @@ A: Yes, for DAYS_EMPLOYED, but NOT for SK_ID_CURR
 
 
 Q: FLAG_OWN_CAR vs. OWN_CAR_AGE?  
-A: ?  
+A: There are no records indicating a lack of car ownership, but having an entry for the age of a car.  
+A: There are five records indicating ownership of a car, but lacking an entry for the age of said car.  
+> df[(df['FLAG_OWN_CAR'] == 0) & (df['OWN_CAR_AGE'].notnull())]  
+#> 0 rows  
+> df[(df['FLAG_OWN_CAR'] == 1) & (df['OWN_CAR_AGE'].isnull())]  
+#> 5 rows  
 
 
 Q: AMT_REQ_CREDIT_BUREAU_YEAR > AMT_REQ_CREDIT_BUREAU_QRT > AMT_REQ_CREDIT_BUREAU_MON > AMT_REQ_CREDIT_BUREAU_WEEK > AMT_REQ_CREDIT_BUREAU_DAY > AMT_REQ_CREDIT_BUREAU_HOUR?  
