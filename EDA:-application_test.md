@@ -141,3 +141,23 @@ Higher education                 24.35%
 Incomplete higher                 3.34%  
 Secondary / secondary special    71.02%  
 Lower secondary                   1.24%  
+
+REGION_RATING_CLIENT  
+Description:  
+Our rating of the region where client lives (1,2,3)  
+Value Counts:  
+2    226984 (0.738133)  
+3     48330 (0.157165)  
+1     32197 (0.104702)  
+This should be treated as a Categorical - Ordinal variable.  
+Check this relationship between this and REGION_RATING_CLIENT_W_CITY.  
+
+REGION_RATING_CLIENT_W_CITY  
+Description:  
+Our rating of the region where client lives with taking city into account (1,2,3)  
+Value Counts:  
+2    229,484 (0.7463)  
+3     43,860 (0.1426)  
+1     34,167 (0.1111)  
+This should be treated as a Categorical - Ordinal variable.  
+Check this relationship between this and REGION_RATING_CLIENT.  
