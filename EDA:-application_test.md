@@ -15,7 +15,7 @@ A: There are five records indicating ownership of a car, but lacking an entry fo
 #> 5 rows  
 
 Q: FLAG_OWN_REALTY vs. HOUSETYPE_MODE?  
-A: There are 45,433 records indicating a lack of realty ownership, but having an entry for the age of a car.  
+A: There are 45,433 records indicating a lack of realty ownership, but having an entry for the type of housing.  
 A: There are 105,531 records indicating ownership of realty, but lacking an entry for the type of housing.  
 > df[(df['FLAG_OWN_REALTY'] == 0) & (df['HOUSETYPE_MODE'].notnull())]  
 #> 45433 rows  
