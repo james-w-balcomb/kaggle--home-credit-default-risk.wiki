@@ -1,10 +1,12 @@
 Q: "XNA" means missing value?  
 A: Yes, for CODE_GENDER and ORGANIZATION_TYPE  
 
-
 Q: 365243 means missing value?  
 A: Yes, for DAYS_EMPLOYED, but NOT for SK_ID_CURR  
 
+
+Q: AMT_REQ_CREDIT_BUREAU_YEAR > AMT_REQ_CREDIT_BUREAU_QRT > AMT_REQ_CREDIT_BUREAU_MON > AMT_REQ_CREDIT_BUREAU_WEEK > AMT_REQ_CREDIT_BUREAU_DAY > AMT_REQ_CREDIT_BUREAU_HOUR?  
+A: Nope. Counts are exclusive per time-frame.  
 
 Q: FLAG_OWN_CAR vs. OWN_CAR_AGE?  
 A: There are no records indicating a lack of car ownership, but having an entry for the age of a car.  
@@ -22,9 +24,11 @@ A: There are 105,531 records indicating ownership of realty, but lacking an entr
 > df[(df['FLAG_OWN_REALTY'] == 1) & (df['HOUSETYPE_MODE'].isnull())]  
 #> 105531 rows  
 
-Q: AMT_REQ_CREDIT_BUREAU_YEAR > AMT_REQ_CREDIT_BUREAU_QRT > AMT_REQ_CREDIT_BUREAU_MON > AMT_REQ_CREDIT_BUREAU_WEEK > AMT_REQ_CREDIT_BUREAU_DAY > AMT_REQ_CREDIT_BUREAU_HOUR?  
-A: Nope. Counts are exclusive per time-frame.  
+Q: REGION_RATING_CLIENT vs. REGION_RATING_CLIENT_W_CITY?
+A: ?
 
+
+EXT_SOURCE_1 & EXT_SOURCE_2 & EXT_SOURCE_3
 Presumable, EXT_SOURCE_1, EXT_SOURCE_2, and EXT_SOURCE_3 are the FICO scores from Equifax, Experian, and TransUnion.
 
 EXT_SOURCE_1  
