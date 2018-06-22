@@ -15,7 +15,12 @@ A: There are five records indicating ownership of a car, but lacking an entry fo
 #> 5 rows  
 
 Q: FLAG_OWN_REALTY vs. HOUSETYPE_MODE?  
-A: ?  
+A: There are 45,433 records indicating a lack of realty ownership, but having an entry for the age of a car.  
+A: There are 105,531 records indicating ownership of realty, but lacking an entry for the type of housing.  
+> df[(df['FLAG_OWN_REALTY'] == 0) & (df['HOUSETYPE_MODE'].notnull())]  
+#> 45433 rows  
+> df[(df['FLAG_OWN_REALTY'] == 1) & (df['HOUSETYPE_MODE'].isnull())]  
+#> 105531 rows  
 
 Q: AMT_REQ_CREDIT_BUREAU_YEAR > AMT_REQ_CREDIT_BUREAU_QRT > AMT_REQ_CREDIT_BUREAU_MON > AMT_REQ_CREDIT_BUREAU_WEEK > AMT_REQ_CREDIT_BUREAU_DAY > AMT_REQ_CREDIT_BUREAU_HOUR?  
 A: Nope. Counts are exclusive per time-frame.  
