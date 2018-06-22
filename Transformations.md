@@ -1,4 +1,8 @@
 ```python
+
+df['FLAG_OWN_CAR'] = pd.Series(np.where(df['FLAG_OWN_CAR'].values == 'Y', 1, 0), df.index)  
+df['FLAG_OWN_REALTY'] = pd.Series(np.where(df['FLAG_OWN_REALTY'].values == 'Y', 1, 0), df.index)  
+
 df['CODE_GENDER'] = df['CODE_GENDER'].replace('XNA', np.nan)  
 df['ORGANIZATION_TYPE'] = df['ORGANIZATION_TYPE'].replace('XNA', np.nan)  
 
