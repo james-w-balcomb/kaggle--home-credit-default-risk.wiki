@@ -14,6 +14,8 @@ A: There are five records indicating ownership of a car, but lacking an entry fo
 > df[(df['FLAG_OWN_CAR'] == 1) & (df['OWN_CAR_AGE'].isnull())]  
 #> 5 rows  
 
+Q: FLAG_OWN_REALTY vs. HOUSETYPE_MODE?  
+A: ?  
 
 Q: AMT_REQ_CREDIT_BUREAU_YEAR > AMT_REQ_CREDIT_BUREAU_QRT > AMT_REQ_CREDIT_BUREAU_MON > AMT_REQ_CREDIT_BUREAU_WEEK > AMT_REQ_CREDIT_BUREAU_DAY > AMT_REQ_CREDIT_BUREAU_HOUR?  
 A: Nope. Counts are exclusive per time-frame.  
