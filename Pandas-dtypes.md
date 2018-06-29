@@ -1,3 +1,5 @@
+TODO(JamesBalcomb): change this to be a parameter passed to pandas.read_table
+
 df['SK_ID_CURR'].astype('category')  
 df['TARGET'].astype('category')  
 df['NAME_CONTRACT_TYPE'].astype('category')  
