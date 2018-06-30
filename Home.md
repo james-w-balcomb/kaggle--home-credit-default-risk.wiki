@@ -11,12 +11,12 @@ Submissions are evaluated on area under the ROC curve between the predicted prob
 
 
 ### Submission File
-For each SK_ID_CURR in the test set, you must predict a probability for the TARGET variable.
-The file should contain a header and have the following format:
-SK_ID_CURR,TARGET
-100001,0.12
-100005,0.90
-100013,0.23
+For each SK_ID_CURR in the test set, you must predict a probability for the TARGET variable.  
+The file should contain a header and have the following format:  
+SK_ID_CURR,TARGET  
+100001,0.12  
+100005,0.90  
+100013,0.23  
 
 
 ### Data-Sets
