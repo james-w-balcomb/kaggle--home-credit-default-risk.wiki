@@ -1,8 +1,23 @@
-Welcome to the kaggle--home-credit-default-risk wiki!!  
+Welcome to the kaggle--home-credit-default-risk wiki!!
+
 
 Target Variable is 'TARGET' in application_train.csv.  
 Description:  
 Target variable (1 - client with payment difficulties: he/she had late payment more than X days on at least one of the first Y installments of the loan in our sample, 0 - all other cases)  
+
+
+### Evaluation
+Submissions are evaluated on area under the ROC curve between the predicted probability and the observed target.  
+
+
+### Submission File
+For each SK_ID_CURR in the test set, you must predict a probability for the TARGET variable.
+The file should contain a header and have the following format:
+SK_ID_CURR,TARGET
+100001,0.12
+100005,0.90
+100013,0.23
+
 
 ### Data-Sets
 Data-Set 1 (DS1): application_train (application_train.csv)  
