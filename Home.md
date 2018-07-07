@@ -7,7 +7,7 @@ Target variable (1 - client with payment difficulties: he/she had late payment m
 
 
 ### Evaluation
-Submissions are evaluated on area under the ROC curve between the predicted probability and the observed target.  
+Submissions are evaluated on the Area Under the ROC Curve (AUC) between the predicted probability and the observed target.  
 
 
 ### Submission File
