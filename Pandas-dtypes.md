@@ -43,6 +43,14 @@ df = pandas.read_table(
                 'EXT_SOURCE_2':'float64',
                 'EXT_SOURCE_3':'float64',
                 'FLAG_CONT_MOBILE':'object',
+                'FLAG_DOCUMENT_2':'object',
+                'FLAG_DOCUMENT_3':'object',
+                'FLAG_DOCUMENT_4':'object',
+                'FLAG_DOCUMENT_5':'object',
+                'FLAG_DOCUMENT_6':'object',
+                'FLAG_DOCUMENT_7':'object',
+                'FLAG_DOCUMENT_8':'object',
+                'FLAG_DOCUMENT_9':'object',
                 'FLAG_DOCUMENT_10':'object',
                 'FLAG_DOCUMENT_11':'object',
                 'FLAG_DOCUMENT_12':'object',
@@ -53,16 +61,8 @@ df = pandas.read_table(
                 'FLAG_DOCUMENT_17':'object',
                 'FLAG_DOCUMENT_18':'object',
                 'FLAG_DOCUMENT_19':'object',
-                'FLAG_DOCUMENT_2':'object',
                 'FLAG_DOCUMENT_20':'object',
                 'FLAG_DOCUMENT_21':'object',
-                'FLAG_DOCUMENT_3':'object',
-                'FLAG_DOCUMENT_4':'object',
-                'FLAG_DOCUMENT_5':'object',
-                'FLAG_DOCUMENT_6':'object',
-                'FLAG_DOCUMENT_7':'object',
-                'FLAG_DOCUMENT_8':'object',
-                'FLAG_DOCUMENT_9':'object',
                 'FLAG_EMAIL':'object',
                 'FLAG_EMP_PHONE':'object',
                 'FLAG_MOBIL':'object',
@@ -137,6 +137,14 @@ df = pandas.read_table(
 df['CODE_GENDER'] = df['CODE_GENDER'].astype('category')
 df['EMERGENCYSTATE_MODE'] = df['EMERGENCYSTATE_MODE'].astype('category')
 df['FLAG_CONT_MOBILE'] = df['FLAG_CONT_MOBILE'].astype('category')
+df['FLAG_DOCUMENT_2'] = df['FLAG_DOCUMENT_2'].astype('category')
+df['FLAG_DOCUMENT_3'] = df['FLAG_DOCUMENT_3'].astype('category')
+df['FLAG_DOCUMENT_4'] = df['FLAG_DOCUMENT_4'].astype('category')
+df['FLAG_DOCUMENT_5'] = df['FLAG_DOCUMENT_5'].astype('category')
+df['FLAG_DOCUMENT_6'] = df['FLAG_DOCUMENT_6'].astype('category')
+df['FLAG_DOCUMENT_7'] = df['FLAG_DOCUMENT_7'].astype('category')
+df['FLAG_DOCUMENT_8'] = df['FLAG_DOCUMENT_8'].astype('category')
+df['FLAG_DOCUMENT_9'] = df['FLAG_DOCUMENT_9'].astype('category')
 df['FLAG_DOCUMENT_10'] = df['FLAG_DOCUMENT_10'].astype('category')
 df['FLAG_DOCUMENT_11'] = df['FLAG_DOCUMENT_11'].astype('category')
 df['FLAG_DOCUMENT_12'] = df['FLAG_DOCUMENT_12'].astype('category')
@@ -147,16 +155,8 @@ df['FLAG_DOCUMENT_16'] = df['FLAG_DOCUMENT_16'].astype('category')
 df['FLAG_DOCUMENT_17'] = df['FLAG_DOCUMENT_17'].astype('category')
 df['FLAG_DOCUMENT_18'] = df['FLAG_DOCUMENT_18'].astype('category')
 df['FLAG_DOCUMENT_19'] = df['FLAG_DOCUMENT_19'].astype('category')
-df['FLAG_DOCUMENT_2'] = df['FLAG_DOCUMENT_2'].astype('category')
 df['FLAG_DOCUMENT_20'] = df['FLAG_DOCUMENT_20'].astype('category')
 df['FLAG_DOCUMENT_21'] = df['FLAG_DOCUMENT_21'].astype('category')
-df['FLAG_DOCUMENT_3'] = df['FLAG_DOCUMENT_3'].astype('category')
-df['FLAG_DOCUMENT_4'] = df['FLAG_DOCUMENT_4'].astype('category')
-df['FLAG_DOCUMENT_5'] = df['FLAG_DOCUMENT_5'].astype('category')
-df['FLAG_DOCUMENT_6'] = df['FLAG_DOCUMENT_6'].astype('category')
-df['FLAG_DOCUMENT_7'] = df['FLAG_DOCUMENT_7'].astype('category')
-df['FLAG_DOCUMENT_8'] = df['FLAG_DOCUMENT_8'].astype('category')
-df['FLAG_DOCUMENT_9'] = df['FLAG_DOCUMENT_9'].astype('category')
 df['FLAG_EMAIL'] = df['FLAG_EMAIL'].astype('category')
 df['FLAG_EMP_PHONE'] = df['FLAG_EMP_PHONE'].astype('category')
 df['FLAG_MOBIL'] = df['FLAG_MOBIL'].astype('category')
