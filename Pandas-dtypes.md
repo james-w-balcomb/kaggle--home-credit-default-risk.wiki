@@ -1,3 +1,4 @@
+```python
 df = pandas.read_table(
         data_file_path + data_file_name,
         sep=',',
@@ -126,8 +127,10 @@ df = pandas.read_table(
                 'AMT_REQ_CREDIT_BUREAU_YEAR':'float64'
                 }
         )
+```
 
 
+```python
 df['CODE_GENDER'] = df['CODE_GENDER'].astype('category')  
 df['EMERGENCYSTATE_MODE'] = df['EMERGENCYSTATE_MODE'].astype('category')  
 df['FLAG_CONT_MOBILE'] = df['FLAG_CONT_MOBILE'].astype('category')  
@@ -207,3 +210,4 @@ df['REGION_RATING_CLIENT_W_CITY'] = df['REGION_RATING_CLIENT_W_CITY'].astype(
                 1
                 ]
         )
+```
