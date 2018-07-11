@@ -176,8 +176,6 @@ df['REG_CITY_NOT_LIVE_CITY'] = df['REG_CITY_NOT_LIVE_CITY'].astype('category')
 df['REG_CITY_NOT_WORK_CITY'] = df['REG_CITY_NOT_WORK_CITY'].astype('category')  
 df['REG_REGION_NOT_LIVE_REGION'] = df['REG_REGION_NOT_LIVE_REGION'].astype('category')  
 df['REG_REGION_NOT_WORK_REGION'] = df['REG_REGION_NOT_WORK_REGION'].astype('category')  
-df['SK_ID_CURR'] = df['SK_ID_CURR'].astype('category')  
-df['TARGET'] = df['TARGET'].astype('category')  
 df['WALLSMATERIAL_MODE'] = df['WALLSMATERIAL_MODE'].astype('category')  
 df['WEEKDAY_APPR_PROCESS_START'] = df['WEEKDAY_APPR_PROCESS_START'].astype('category')  
 
