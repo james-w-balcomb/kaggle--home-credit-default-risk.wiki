@@ -1,7 +1,8 @@
 Welcome to the kaggle--home-credit-default-risk wiki!!
 
 
-Target Variable is 'TARGET' in application_train.csv.  
+### Dependent Variable (DV)
+The target outcome is 1, in the target variable 'TARGET', in the application_train.csv file.  
 Description:  
 Target variable (1 - client with payment difficulties: he/she had late payment more than X days on at least one of the first Y installments of the loan in our sample, 0 - all other cases)  
 
@@ -31,7 +32,6 @@ Data-Set 8 (DS8): previous_application (previous_application.csv)
 
 
 ### Baseline Values for Variables:  
+CODE_GENDER: "F" {"F", "M", "XNA"}  
+EMERGENCYSTATE_MODE: "No" {"No", "Yes", NaN}  
 NAME_CONTRACT_TYPE: "Cash loans" {"Cash loans", "Revolving loans"}  
-
-
-EMERGENCYSTATE_MODE: "No" {"No", NaN, "Yes"}  
