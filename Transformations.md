@@ -1,5 +1,4 @@
 ```python
-
 df['FLAG_OWN_CAR'] = pd.Series(np.where(df['FLAG_OWN_CAR'].values == 'Y', 1, 0), df.index)
 df['FLAG_OWN_REALTY'] = pd.Series(np.where(df['FLAG_OWN_REALTY'].values == 'Y', 1, 0), df.index)
 
@@ -8,10 +7,10 @@ df['ORGANIZATION_TYPE'] = df['ORGANIZATION_TYPE'].replace('XNA', np.nan)
 
 df['DAYS_EMPLOYED'] = df['DAYS_EMPLOYED'].replace(365243, np.nan)
 
-df.loc[df.SK_ID_CURR == 141289, 'CODE_GENDER'] = 'F'
-df.loc[df.SK_ID_CURR == 319880, 'CODE_GENDER'] = 'F'
-df.loc[df.SK_ID_CURR == 196708, 'CODE_GENDER'] = 'F'
-df.loc[df.SK_ID_CURR == 144669, 'CODE_GENDER'] = 'M'
+df.loc[df['SK_ID_CURR'] == '141289', 'CODE_GENDER'] = 'F'
+df.loc[df['SK_ID_CURR'] == '319880', 'CODE_GENDER'] = 'F'
+df.loc[df['SK_ID_CURR'] == '196708', 'CODE_GENDER'] = 'F'
+df.loc[df['SK_ID_CURR'] == '144669', 'CODE_GENDER'] = 'M'
 
 df['EMERGENCYSTATE_MODE'].fillna('MISSING', inplace=True)
 df['EMERGENCYSTATE_MODE__MISSING'] = pd.Series(np.where(df['EMERGENCYSTATE_MODE'].values == 'MISSING', 1, 0), df.index)
