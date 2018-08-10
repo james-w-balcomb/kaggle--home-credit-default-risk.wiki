@@ -1,3 +1,11 @@
+There is one Categorical-Dichotomous variable that has more than two unique/distinct values.  
+It is 'CODE_GENDER.  
+
+
+There are three Categorical-Dichotomous variables that are not coded as {0,1}.  
+They are CODE_GENDER, FLAG_OWN_CAR, and FLAG_OWN_REALTY.  
+
+
 Q: "XNA" means missing value?  
 A: Yes, for CODE_GENDER and ORGANIZATION_TYPE  
 
