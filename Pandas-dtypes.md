@@ -115,7 +115,7 @@ df = pandas.read_table(
                 'REGION_RATING_CLIENT':'object',
                 'REGION_RATING_CLIENT_W_CITY':'object',
                 'SK_ID_CURR':'object',
-                'TARGET':'int64',
+                'TARGET':'object',
                 'TOTALAREA_MODE':'float64',
                 'WALLSMATERIAL_MODE':'object',
                 'WEEKDAY_APPR_PROCESS_START':'object',
