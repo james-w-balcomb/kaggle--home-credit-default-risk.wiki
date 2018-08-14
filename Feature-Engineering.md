@@ -22,3 +22,6 @@ df['ratio__DAYS_LAST_PHONE_CHANGE__DAYS_BIRTH'] = df['DAYS_LAST_PHONE_CHANGE'] /
 #
 df['ratio__DAYS_REGISTRATION__DAYS_BIRTH'] = df['DAYS_REGISTRATION'] / df['DAYS_BIRTH']
 ```
+
+# References
+kailex--tidy-xgb-all-tables-0-796.R
