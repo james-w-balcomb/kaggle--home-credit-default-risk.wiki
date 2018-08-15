@@ -1,7 +1,7 @@
 # Ratios / Percentages
 
 ```python
-#
+# ... [1]
 df['ratio__AMT_CREDIT__ANNUITY_RATIO'] = df['AMT_CREDIT'] / df['AMT_ANNUITY']
 
 #
@@ -24,4 +24,7 @@ df['ratio__DAYS_REGISTRATION__DAYS_BIRTH'] = df['DAYS_REGISTRATION'] / df['DAYS_
 ```
 
 # References
+[1]
+https://www.kaggle.com/c/home-credit-default-risk/discussion/62707
+[]
 kailex--tidy-xgb-all-tables-0-796.R
