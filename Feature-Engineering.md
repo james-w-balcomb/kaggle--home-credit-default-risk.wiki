@@ -29,4 +29,9 @@ https://www.kaggle.com/c/home-credit-default-risk/discussion/62707
 
 
 [2]
-kailex--tidy-xgb-all-tables-0-796.R
+https://www.kaggle.com/kailex/tidy-xgb-all-tables-0-796
+
+
+[3]
+https://www.kaggle.com/willkoehrsen/introduction-to-manual-feature-engineering
+
