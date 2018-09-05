@@ -6,6 +6,9 @@ There are three Categorical-Dichotomous variables that are not coded as {0,1}.
 They are CODE_GENDER, FLAG_OWN_CAR, and FLAG_OWN_REALTY.  
 
 
+There are three categorical variables where the values are all numbers.
+They are HOUR_APPR_PROCESS_START, REGION_RATING_CLIENT, and REGION_RATING_CLIENT_W_CITY.
+
 There are two cyclical variables.
 They are HOUR_APPR_PROCESS_START and WEEKDAY_APPR_PROCESS_START.
 
