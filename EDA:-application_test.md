@@ -6,6 +6,10 @@ There are three Categorical-Dichotomous variables that are not coded as {0,1}.
 They are CODE_GENDER, FLAG_OWN_CAR, and FLAG_OWN_REALTY.  
 
 
+There are two cyclical variables.
+They are HOUR_APPR_PROCESS_START and WEEKDAY_APPR_PROCESS_START.
+
+
 Q: "XNA" means missing value?  
 A: Yes, for CODE_GENDER and ORGANIZATION_TYPE  
 
