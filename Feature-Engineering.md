@@ -1,5 +1,12 @@
 # Ratios / Percentages
 
+
+Income per Child  
+Ratio of Income to Amount Borrowed  
+Rank of Income per Job Type  
+Percentage of Price that was Financed  
+
+
 ```python
 # ... [1]
 df['ratio__AMT_CREDIT__ANNUITY_RATIO'] = df['AMT_CREDIT'] / df['AMT_ANNUITY']
